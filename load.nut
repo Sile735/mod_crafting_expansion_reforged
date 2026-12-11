@@ -3,3 +3,4 @@
 // ships a top-level "hooks/" folder (e.g. Draugr Reduced HP). Enumerating the whole folder would also
 // run those mods' files a second time, so only this mod's own files are listed here.
 ::include("hooks/items/loot/rf_geist_tear_item.nut");
+::include("hooks/skills/fleetfoot_shuffle.nut");

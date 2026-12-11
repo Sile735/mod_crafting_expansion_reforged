@@ -20,7 +20,7 @@ Drink to gain a permanent mutation (with the usual mutation sickness).
 | Dastard's Valor *(Ancient Priest)* | Synapse Blockage | Cannot drop below Breaking morale (never Fleeing) | 2x Lindwurm Blood, 1x Ancient Wood | 5000 |
 | Elixir of Perseverance *(Fallen Hero)* | Reactive Muscle Tissue | No Fatigue from enemy attacks, hit or miss | 2x Shimmering Ashes, 1x Giant Skull and Bones | 3500 |
 | Deadman's Drink *(Geist)* | Kinetic Coating | +5% of melee damage ignores armor | 3x Nachzehrer Horn, 2x Geist Tear | 1250 |
-| Potion of Fleetfoot *(Goblin Grunt)* | Reactive Leg Muscles | Rotation and Footwork cost 2 AP and 50% less Fatigue | 3x Acidic Saliva, 1x Nachzehrer Brain | 2500 |
+| Potion of Fleetfoot *(Goblin Grunt)* | Reactive Leg Muscles | Rotation and Footwork cost 2 AP and 50% less Fatigue; Dynamic Duo's Shuffle costs 1 AP less and 50% less Fatigue | 3x Acidic Saliva, 1x Nachzehrer Brain | 2500 |
 | Deadeye's Draught *(Goblin Overseer)* | Mutated Cornea | +5% of bow and crossbow damage ignores armor | 3x Acidic Saliva, 3x Jagged Fangs | 1250 |
 | Potion of Malevolence *(Hexe)* | Sympathetic Call | Reflects hitpoint damage received back at the attacker | 1x Witch Hair, 1x Mysterious Herbs, 1x Poisoned Apple | 2500 |
 | Elixir of Boneflesh *(Honor Guard)* | Subdermal Stitching | 25–50% less damage from piercing attacks | 1x Ancient Wood, 2x Giant Skull and Bones | 5000 |
@@ -97,6 +97,9 @@ The mod is **safe to add to an existing savegame**.
 ---
 
 ## Changelog
+
+**0.4.2**
+- Potion of Fleetfoot also eases Dynamic Duo's Shuffle (Reforged): 1 less Action Point and 50% less Fatigue. The potion and its effect show this in their tooltips
 
 **0.4.1**
 - Alp Trophy Necklace +1 tooltip uses the game's term: "Resolve against mental attacks (fear and mind control)"
